@@ -21,10 +21,6 @@
 <img height="32" width="32" src="https://cdn.simpleicons.org/html5/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/css/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/javascript/white" /> &nbsp;
-<img height="32" width="32" src="https://cdn.simpleicons.org/typescript/white" /> &nbsp;
-<img height="32" width="32" src="https://cdn.simpleicons.org/react/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/nextdotjs/white" /> &nbsp;
-<img height="32" width="32" src="https://cdn.simpleicons.org/tailwindcss/white" /> &nbsp;
-<img height="32" width="32" src="https://cdn.simpleicons.org/nodedotjs/white" />
 
 ---
