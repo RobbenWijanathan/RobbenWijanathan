@@ -3,7 +3,6 @@
 #### Projects List [project-portfolio](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
 #### Language & Tools I Use the Most
 <img height="32" width="32" src="https://cdn.simpleicons.org/python/white" /> &nbsp;
-<img height="32" width="32" src="https://cdn.simpleicons.org/r/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/numpy/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/pandas/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/scipy/white" /> &nbsp;
