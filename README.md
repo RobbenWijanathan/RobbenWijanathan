@@ -1,13 +1,7 @@
-i do math stuff, data stuff, music stuff.
-
-### Portfolio Website
-[robn's work](https://robn-work.vercel.app/)
-
-### Projects List
-[project-portfolio](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
-
-### Language & Tools I Use the Most
-
+## i do math stuff, data stuff, music stuff, dev stuff.
+#### Portfolio Website [robn's work](https://robn-work.vercel.app/)
+#### Projects List [project-portfolio](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
+#### Language & Tools I Use the Most
 <img height="32" width="32" src="https://cdn.simpleicons.org/python/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/jupyter/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/r/white" /> &nbsp;
