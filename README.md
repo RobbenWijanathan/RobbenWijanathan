@@ -2,7 +2,7 @@
 #### portfolio [robn's work](https://robn-work.vercel.app/)
 #### project list [project-portfolio](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
 #### [Email](mailto:robbenwijanathan@gmail.com) • [LinkedIn](https://www.linkedin.com/feed/robnw)
-tech stack
+## tech stack
 <img height="32" width="32" src="https://cdn.simpleicons.org/python/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/numpy/white" /> &nbsp;
 <img height="32" width="32" src="https://cdn.simpleicons.org/pandas/white" /> &nbsp;
