@@ -1,5 +1,3 @@
-# Robben Wijanathan.
-
 i do math stuff, data stuff, music stuff.
 
 ### Portfolio Website
