@@ -1,6 +1,6 @@
 ## i do math stuff, data stuff, music stuff, dev stuff.
-#### portfolio [robn's work](https://robn-work.vercel.app/)
-#### project list [project-portfolio](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
+#### [robn's work](https://robn-work.vercel.app/)
+#### [project-list](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md)
 #### [Email](mailto:robbenwijanathan@gmail.com) • [LinkedIn](https://www.linkedin.com/feed/robnw)
 ## tech stack
 <img height="32" width="32" src="https://cdn.simpleicons.org/python/white" /> &nbsp;
