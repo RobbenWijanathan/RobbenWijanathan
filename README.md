@@ -1,4 +1,4 @@
-## i do data stuff, math stuff, dev stuff, and occasionally music stuff.
+## yoooooooooooooooooooooooooo
 
 hey, i’m robben wijanathan, a computer science & mathematics student who likes digging into data and finding something worth explaining. 
 
