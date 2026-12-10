@@ -1,6 +1,6 @@
 ## hey twin
 
-i’m robben, a computer science & mathematics student who likes digging into stuff and finding stuff worth explaining (or sometimes not).
+names wijanathan, robben wijanathan (james bond reference). a computer science & mathematics student who likes digging into stuff and finding stuff worth explaining (or sometimes not).
 
 i’m also a math nerd who sometimes teaches other math nerds. i occasionally build web apps that look cool or do something useful for me or someone else.
 
