@@ -1,14 +1,10 @@
 ## i do data stuff, math stuff, dev stuff, and occasionally music stuff.
 
-hey, i’m robben wijanathan, a computer science & mathematics student who likes finding patterns in data and checking whether they actually mean anything. i work with statistics, forecasting, and machine learning, mostly in python, turning questions into models i can test and explain.
+hey, i’m robben wijanathan, a computer science & mathematics student who turns data into forecasts, machine learning models, and occasionally more questions. 
 
-i’ve built models to forecast insurance claims and classify waste images. apparently, “what will this cost?” and “which bin does this go in?” are both machine learning problems. i like making sure the answers hold up outside the notebook.
+i also teach math and make study guides, because “it’s obvious” has never helped anyone understand calculus. 
 
-math is a big part of how i think, and i enjoy helping people make sense of it. i tutor sat math, have volunteered with teach for indonesia, and make study guides for classmates. “it’s obvious” is my least favorite explanation, closely followed by “just memorize it.”
-
-i also build web apps with next.js and laravel, including an order-management system for my family’s martabak business. nothing encourages practical software decisions quite like someone waiting for their receipt.
-
-sometimes i overthink music through recommendation systems and audio analysis. sometimes i remember i can just listen.
+i build web apps too, and sometimes turn music into a project instead of just listening like a normal person.
 
 [my work](https://robn-work.vercel.app/) · [projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
