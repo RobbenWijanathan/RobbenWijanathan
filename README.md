@@ -4,7 +4,7 @@ name’s wijanathan, robben wijanathan (james bond reference). i’m a computer 
 
 i’m also a math nerd who sometimes teaches other math nerds. you don’t actually have to be a math nerd; one of us is enough.
 
-i occasionally build web apps that look cool or do something useful for me or someone else. my family runs a martabak business, so i built them an order-management system. everyone contributes differently.
+i occasionally build web apps that look cool or do something useful for me or someone else.
 
 i like music, although i keep finding ways to get python involved. i could’ve just made a playlist.
 
