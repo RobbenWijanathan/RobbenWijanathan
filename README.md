@@ -6,7 +6,7 @@ i’m also a math nerd who sometimes teaches other math nerds. you don’t actua
 
 i occasionally build web apps that look cool or do something useful for me or someone else.
 
-i like music, although i keep finding ways to get python involved. i could’ve just made a playlist.
+i like music, although i keep finding ways to get python involved...
 
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
