@@ -1,16 +1,14 @@
-## there's no limit to larp:
+## heyy
 
-hey, i’m robben wijanathan, a computer science & mathematics student who likes digging into data and finding something worth explaining. 
+i’m robben, a computer science & mathematics student who likes digging into data and finding something (or sometimes not) worth explaining. 
 
-i’ve worked on insurance forecasts and waste classification, so “i’m training a model” sometimes means staring at pictures of rubbish. 
+i’ve worked on insurance forecasts and waste classification, so “training a model” sometimes means staring at pictures of rubbish. 
 
-i also teach math and make study guides, and i’d much rather hear “you lost me” than watch someone politely nod through another explanation. 
-
-i build web apps too, including one for my family’s martabak business, which gives user feedback a convenient route to the dinner table. 
+i also teach math and make study guides, build web apps too.
 
 i like music, although i keep finding ways to make that involve python.
 
-[my work](https://robn-work.vercel.app/) · [projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
+[my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
 ## tech stack
 
