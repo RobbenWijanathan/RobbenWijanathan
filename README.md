@@ -1,4 +1,4 @@
-## yoooooooooooooooooooooooooo
+## there's no limit to larp:
 
 hey, i’m robben wijanathan, a computer science & mathematics student who likes digging into data and finding something worth explaining. 
 
