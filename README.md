@@ -1,12 +1,10 @@
-## heyy
+## hey twin
 
-i’m robben, a computer science & mathematics student who likes digging into data and finding something (or sometimes not) worth explaining. 
+i’m robben, a computer science & mathematics student who likes digging into stuff and finding stuff worth explaining (or sometimes not).
 
-i’ve worked on insurance forecasts and waste classification, so “training a model” sometimes means staring at pictures of rubbish. 
+i’m also a math nerd who sometimes teaches other math nerds. i occasionally build web apps that look cool or do something useful for me or someone else.
 
-i also teach math and make study guides, build web apps too.
-
-i like music, although i keep finding ways to make that involve python.
+i like music, although i keep finding ways to get python involved.
 
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
