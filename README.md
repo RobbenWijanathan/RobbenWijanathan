@@ -1,10 +1,12 @@
 ## hey twin
 
-name's wijanathan, robben wijanathan (james bond reference). a computer science & mathematics student who likes digging into stuff and finding stuff worth explaining (or sometimes not).
+name’s wijanathan, robben wijanathan. i’m a computer science & mathematics student who likes digging into stuff, finding patterns in data, and figuring out what’s worth explaining (or sometimes not).
 
-i’m also a math nerd who sometimes teaches other math nerds. i occasionally build web apps that look cool or do something useful for me or someone else.
+i’m also a math nerd who sometimes teaches other math nerds. you don’t actually have to be a math nerd; one of us is enough.
 
-i like music, although i keep finding ways to get python involved.
+i occasionally build web apps that look cool or do something useful for me or someone else. my family runs a martabak business, so i built them an order-management system. everyone contributes differently.
+
+i like music, although i keep finding ways to get python involved. i could’ve just made a playlist.
 
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
