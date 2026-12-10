@@ -1,10 +1,14 @@
 ## i do data stuff, math stuff, dev stuff, and occasionally music stuff.
 
-hey, i’m robben wijanathan, a computer science & mathematics student who turns data into forecasts, machine learning models, and occasionally more questions. 
+hey, i’m robben wijanathan, a computer science & mathematics student who likes digging into data and finding something worth explaining. 
 
-i also teach math and make study guides, because “it’s obvious” has never helped anyone understand calculus. 
+i’ve worked on insurance forecasts and waste classification, so “i’m training a model” sometimes means staring at pictures of rubbish. 
 
-i build web apps too, and sometimes turn music into a project instead of just listening like a normal person.
+i also teach math and make study guides, and i’d much rather hear “you lost me” than watch someone politely nod through another explanation. 
+
+i build web apps too, including one for my family’s martabak business, which gives user feedback a convenient route to the dinner table. 
+
+i like music, although i keep finding ways to make that involve python.
 
 [my work](https://robn-work.vercel.app/) · [projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
@@ -21,7 +25,6 @@ i build web apps too, and sometimes turn music into a project instead of just li
   <img height="32" width="32" src="https://cdn.simpleicons.org/pytorch/white" alt="pytorch" /> &nbsp;
   <img height="32" width="32" src="https://cdn.simpleicons.org/tensorflow/white" alt="tensorflow" /> &nbsp;
   <img height="32" width="32" src="https://cdn.simpleicons.org/jupyter/white" alt="jupyter" /> &nbsp;
-  <img height="32" width="32" src="https://cdn.simpleicons.org/plotly/white" alt="plotly" /> &nbsp;
   <img height="32" width="32" src="https://cdn.simpleicons.org/apachespark/white" alt="apache spark" />
 </p>
 
