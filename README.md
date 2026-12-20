@@ -1,5 +1,3 @@
-## hey 
-
 a math nerd who sometimes teaches other math nerds, likes data, occasionally builds web apps, and somehow keeps getting python involved in music...
 
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
