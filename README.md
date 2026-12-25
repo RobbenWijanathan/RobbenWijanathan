@@ -9,6 +9,7 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
 - 🎧 **films & music**: real life needs a soundtrack... and better editing.
 - 🏭 **industrial extremism buildings**: looks like the backrooms? i'm taking a pic.
 - 🗺️ **maps**: i spend 1 hour a day roaming around google maps & openstreetmap.
+- 🎒 **backpacks**: tisms. 
 - ➗ **math**: ...duh.
 
 ## my stack
