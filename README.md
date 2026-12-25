@@ -2,14 +2,12 @@
 
 math nerd who sometimes teaches other math nerds, likes data, build web apps (sometimes!), and keep dragging python into music.
 
-python did **not** agree to this. 
-
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email me](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 
 ## stuff i love (way too much)
 
 - 🎧 **films & music**: real life needs a soundtrack... and better editing.
-- 🏭 **big scary industrial buildings**: looks like the backrooms? i'm taking a pic!
+- 🏭 **industrial extremism buildings**: looks like the backrooms? i'm taking a pic.
 - 🗺️ **maps**: i spend 1 hour a day roaming around google maps & openstreetmap.
 - ➗ **math**: ...duh.
 
