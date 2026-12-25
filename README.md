@@ -14,7 +14,7 @@ python did not consent to this.
  
 ## tech stack
  
-**data & ml** (where gradients descend, along with my sleep schedule)
+**data & ml** 
  
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/python/8b949e" alt="python" /> &nbsp;
@@ -28,14 +28,14 @@ python did not consent to this.
   <img height="24" width="24" src="https://cdn.simpleicons.org/apachespark/8b949e" alt="apache spark" />
 </p>
  
-**math & notes** (because screenshots of handwritten integrals are a crime)
+**math & notes** 
  
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/latex/8b949e" alt="latex" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/typst/8b949e" alt="typst" />
 </p>
  
-**dev & tools** (center div. commit "fix". commit "actual fix".)
+**dev & tools** 
  
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/html5/8b949e" alt="html" /> &nbsp;
