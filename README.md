@@ -1,21 +1,21 @@
-math nerd. occasionally teaches other math nerds. likes data, sometimes builds web apps, and keeps dragging python into music.
- 
-python did not consent to this.
- 
-[my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
- 
-## what i actually do
- 
-- **math:** prove it's true, then check with numpy anyway. trust issues.
-- **data:** find signal in noise. sometimes it's just noise with a nice chart.
-- **music:** make a track, then analyze it until it stops being fun.
-- **teaching:** say "this one's easy", immediately regret it.
-- **web:** it works on my machine. vercel is still deciding.
- 
-## tech stack
- 
-**data & ml** 
- 
+math nerd who sometimes teaches other math nerds.
+i like data, i build web apps (sometimes!), and i keep dragging python into music.
+
+python did **not** agree to this. 
+
+[my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email me](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
+
+## stuff i love (way too much)
+
+- 🎧 **films & music**: real life needs a soundtrack... and better editing.
+- 🏭 **big scary industrial buildings**: looks like the backrooms? i'm taking a pic!
+- 🗺️ **maps**: i spend 1 hour a day roaming around google maps & openstreetmap.
+- ➗ **math**: ...duh.
+
+## my stack
+
+**data & ml**
+
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/python/8b949e" alt="python" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/numpy/8b949e" alt="numpy" /> &nbsp;
@@ -27,16 +27,16 @@ python did not consent to this.
   <img height="24" width="24" src="https://cdn.simpleicons.org/jupyter/8b949e" alt="jupyter" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/apachespark/8b949e" alt="apache spark" />
 </p>
- 
-**math & notes** 
- 
+
+**math & notes**
+
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/latex/8b949e" alt="latex" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/typst/8b949e" alt="typst" />
 </p>
- 
-**dev & tools** 
- 
+
+**web & tools**
+
 <p>
   <img height="24" width="24" src="https://cdn.simpleicons.org/html5/8b949e" alt="html" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/css/8b949e" alt="css" /> &nbsp;
@@ -46,8 +46,7 @@ python did not consent to this.
   <img height="24" width="24" src="https://cdn.simpleicons.org/git/8b949e" alt="git" /> &nbsp;
   <img height="24" width="24" src="https://cdn.simpleicons.org/github/8b949e" alt="github" />
 </p>
- 
+
 ---
- 
-<sub>currently overfitting to my own hobbies.</sub>
- 
+
+<sub>currently overfitting to my own hobbies</sub>
