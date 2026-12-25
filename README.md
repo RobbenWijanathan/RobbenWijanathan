@@ -1,5 +1,6 @@
-math nerd who sometimes teaches other math nerds.
-i like data, i build web apps (sometimes!), and i keep dragging python into music.
+## i'm a 
+
+math nerd who sometimes teaches other math nerds, likes data, build web apps (sometimes!), and keep dragging python into music.
 
 python did **not** agree to this. 
 
