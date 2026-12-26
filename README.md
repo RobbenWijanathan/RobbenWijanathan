@@ -49,4 +49,4 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
 
 ---
 
-<sub>currently overfitting to my own hobbies</sub>
+<sub>currently overfitting to my own hobbies · <a href="https://ko-fi.com/robnw">buy me a coffee</a> ☕ (more data helps, probably)</sub>
