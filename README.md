@@ -14,37 +14,25 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
 
 ## my stack
 
-**data & ml**
-
 <p>
-  <img height="24" width="24" src="https://cdn.simpleicons.org/python/8b949e" alt="python" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/numpy/8b949e" alt="numpy" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/pandas/8b949e" alt="pandas" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/scipy/8b949e" alt="scipy" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/scikitlearn/8b949e" alt="scikit-learn" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/pytorch/8b949e" alt="pytorch" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/tensorflow/8b949e" alt="tensorflow" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/jupyter/8b949e" alt="jupyter" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/apachespark/8b949e" alt="apache spark" />
-</p>
-
-**math & notes**
-
-<p>
-  <img height="24" width="24" src="https://cdn.simpleicons.org/latex/8b949e" alt="latex" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/typst/8b949e" alt="typst" />
-</p>
-
-**web & tools**
-
-<p>
-  <img height="24" width="24" src="https://cdn.simpleicons.org/html5/8b949e" alt="html" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/css/8b949e" alt="css" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/javascript/8b949e" alt="javascript" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/nextdotjs/8b949e" alt="next.js" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/mysql/8b949e" alt="mysql" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/git/8b949e" alt="git" /> &nbsp;
-  <img height="24" width="24" src="https://cdn.simpleicons.org/github/8b949e" alt="github" />
+  <img height="32" width="32" src="https://cdn.simpleicons.org/python/8b949e" alt="python" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/numpy/8b949e" alt="numpy" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/pandas/8b949e" alt="pandas" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/scipy/8b949e" alt="scipy" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/scikitlearn/8b949e" alt="scikit-learn" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/pytorch/8b949e" alt="pytorch" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/tensorflow/8b949e" alt="tensorflow" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/jupyter/8b949e" alt="jupyter" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/apachespark/8b949e" alt="apache spark" />
+  <img height="32" width="32" src="https://cdn.simpleicons.org/latex/8b949e" alt="latex" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/typst/8b949e" alt="typst" />
+  <img height="32" width="32" src="https://cdn.simpleicons.org/html5/8b949e" alt="html" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/css/8b949e" alt="css" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/javascript/8b949e" alt="javascript" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/nextdotjs/8b949e" alt="next.js" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/mysql/8b949e" alt="mysql" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/git/8b949e" alt="git" /> &nbsp;
+  <img height="32" width="32" src="https://cdn.simpleicons.org/github/8b949e" alt="github" />
 </p>
 
 ---
