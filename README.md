@@ -1,5 +1,6 @@
 ## i'm a 
 math nerd who sometimes teaches other math nerds, likes data, build web apps (sometimes!), and keep dragging python into music.
+
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email me](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
 ## stuff i love (way too much)
 - 🎧 **films & music.**
