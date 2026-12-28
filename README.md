@@ -1,19 +1,13 @@
 ## i'm a 
-
 math nerd who sometimes teaches other math nerds, likes data, build web apps (sometimes!), and keep dragging python into music.
-
 [my site](https://robn-work.vercel.app/) · [my projects](https://github.com/RobbenWijanathan/project-portfolio/blob/main/README.md) · [email me](mailto:robbenwijanathan@gmail.com) · [linkedin](https://www.linkedin.com/in/robnw/)
-
 ## stuff i love (way too much)
-
 - 🎧 **films & music.**
 - 🏭 **industrial extremism buildings.**
 - 🗺️ **geographical maps.**
 - 🎒 **backpacks.**
 - ➗ **math.**
-
 ## my stack
-
 <p>
   <img height="32" width="32" src="https://cdn.simpleicons.org/python/8b949e" alt="python" /> &nbsp;
   <img height="32" width="32" src="https://cdn.simpleicons.org/numpy/8b949e" alt="numpy" /> &nbsp;
@@ -34,7 +28,4 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
   <img height="32" width="32" src="https://cdn.simpleicons.org/git/8b949e" alt="git" /> &nbsp;
   <img height="32" width="32" src="https://cdn.simpleicons.org/github/8b949e" alt="github" />
 </p>
-
----
-
 <sub>currently overfitting to my own hobbies · <a href="https://ko-fi.com/robnw">buy me a coffee</a> ☕ (more data helps, probably)</sub>
