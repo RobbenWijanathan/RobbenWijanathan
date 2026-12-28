@@ -6,11 +6,11 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
 
 ## stuff i love (way too much)
 
-- 🎧 **films & music**: real life needs a soundtrack... and better editing.
-- 🏭 **industrial extremism buildings**: looks like the backrooms? i'm taking a pic.
-- 🗺️ **maps**: i spend 1 hour a day roaming around google maps & openstreetmap.
-- 🎒 **backpacks**: my 'tism demands proper inventory management.
-- ➗ **math**: ...duh.
+- 🎧 **films & music.**
+- 🏭 **industrial extremism buildings.**
+- 🗺️ **geographical maps.**
+- 🎒 **backpacks.**
+- ➗ **math.**
 
 ## my stack
 
