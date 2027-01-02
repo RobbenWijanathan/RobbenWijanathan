@@ -38,7 +38,7 @@ math nerd who sometimes teaches other math nerds, likes data, build web apps (so
     <img
       src="https://ko-fi.com/img/githubbutton_sm.svg"
       alt="Buy me a coffee on Ko-fi"
-      height="32"
+      height="24"
     />
   </a>
 </p>
